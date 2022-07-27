@@ -69,4 +69,5 @@ During sprint 3 our goal was to stop creating new things and make sure that ever
 was in working order and nice looking to the user. We resolved a lot of the bugs in the code along with 
 settings up a few pages that most applications have such as support and about the creators.
 
+We never needed to meet much, we had a text groupchat along with a very active discord chat where we discussed progress, ideas and what we wanted to do next.
 
